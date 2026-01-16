@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Able And Ready Construction | Prescott AZ</title>
+
+  <meta name="description" content="Able And Ready Construction provides trusted bathroom reconstruction, bathroom remodels, and bathtub upgrades in Prescott, AZ. View services, videos, contact details, and location map.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0b1220;
+      --bg2:#0e1a2e;
+      --card:#0f1e35;
+      --card2:#102542;
+      --line:rgba(148,163,184,.18);
+      --text:#e5e7eb;
+      --muted:#a3b3c7;
+
+      --accent:#38bdf8;
+      --accent2:#22c55e;
+      --accent3:#a78bfa;
+
+      --shadow:0 20px 70px rgba(0,0,0,.35);
+      --radius:20px;
+      --max:1160px;
+      --headerH:78px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      background:radial-gradient(1200px 700px at 15% 10%, rgba(56,189,248,.20), transparent 55%),
+                 radial-gradient(900px 520px at 90% 18%, rgba(34,197,94,.18), transparent 55%),
+                 radial-gradient(900px 520px at 55% 95%, rgba(167,139,250,.14), transparent 55%),
+                 linear-gradient(180deg,var(--bg),var(--bg2));
+      color:var(--text);
+    }
+    a{color:inherit}
+    .container{max-width:var(--max);margin:0 auto;padding:0 18px}
+    .anchor{scroll-margin-top: calc(var(--headerH) + 18px);}
+
+    /* Top notice */
+    .topbar{
+      border-bottom:1px solid var(--line);
+      background:rgba(15,30,53,.55);
+      backdrop-filter: blur(10px);
+    }
+    .topbar .row{
+      display:flex;align-items:center;justify-content:space-between;
+      gap:10px;padding:10px 0;flex-wrap:wrap;
+    }
+    .chip{
+      display:inline-flex;align-items:center;gap:10px;
+      padding:8px 12px;border-radius:999px;
+      background:rgba(255,255,255,.06);
+      border:1px solid var(--line);
+      color:var(--muted);
+      font-weight:800;
+      font-size:.92rem;
+      white-space:nowrap;
+    }
+    .chip b{color:#fff}
+    .actions{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      padding:10px 14px;border-radius:999px;
+      text-decoration:none;font-weight:900;transition:.2s ease;
+      border:1px solid transparent;white-space:nowrap;
+    }
+    .btn.primary{
+      background:linear-gradient(120deg,var(--accent),#60a5fa);
+      color:#06121f;
+      box-shadow:0 18px 40px rgba(56,189,248,.18);
+    }
+    .btn.primary:hover{transform:translateY(-2px)}
+    .btn.ghost{
+      background:rgba(255,255,255,.06);
+      border-color:var(--line);
+      color:#fff;
+    }
+    .btn.ghost:hover{background:rgba(255,255,255,.09)}
+
+    /* Sticky header */
+    header{
+      position:sticky;top:0;z-index:60;
+      background:rgba(11,18,32,.72);
+      backdrop-filter: blur(12px);
+      border-bottom:1px solid var(--line);
+    }
+    .navRow{
+      height:var(--headerH);
+      display:flex;align-items:center;justify-content:space-between;gap:14px;
+    }
+    .brand{
+      display:flex;align-items:center;gap:12px;min-width:240px;
+    }
+    .logo{
+      width:46px;height:46px;border-radius:16px;
+      background:conic-gradient(from 220deg, var(--accent), var(--accent2), var(--accent3), var(--accent));
+      display:grid;place-items:center;
+      color:#06121f;font-family:Manrope;
+      font-weight:1000;
+      box-shadow:0 20px 55px rgba(0,0,0,.35);
+    }
+    .brandText b{
+      display:block;
+      font-family:Manrope;
+      font-size:14px;
+      letter-spacing:-.01em;
+    }
+    .brandText span{
+      display:block;
+      font-weight:800;
+      color:var(--muted);
+      font-size:12px;
+      margin-top:2px;
+    }
+    nav{
+      display:flex;gap:8px;flex-wrap:wrap;justify-content:center;
+    }
+    nav a{
+      text-decoration:none;
+      font-weight:900;
+      font-size:.92rem;
+      padding:10px 12px;
+      border-radius:999px;
+      border:1px solid transparent;
+      color:#fff;
+      transition:.2s ease;
+    }
+    nav a:hover{background:rgba(255,255,255,.06);border-color:var(--line)}
+    .phone{
+      display:inline-flex;align-items:center;gap:10px;
+      padding:10px 14px;border-radius:999px;
+      background:rgba(34,197,94,.10);
+      border:1px solid rgba(34,197,94,.25);
+      font-weight:1000;
+      text-decoration:none;
+    }
+    .phone:hover{filter:brightness(1.03)}
+    @media(max-width:980px){
+      nav{display:none}
+    }
+
+    /* Hero */
+    .hero{padding:44px 0 26px}
+    .heroGrid{
+      display:grid;
+      grid-template-columns:1.15fr .85fr;
+      gap:16px;
+      align-items:stretch;
+    }
+    .heroCard{
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      box-shadow:var(--shadow);
+      overflow:hidden;
+      position:relative;
+    }
+    .heroCard:before{
+      content:"";
+      position:absolute;inset:-60px;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(56,189,248,.22), transparent 55%),
+        radial-gradient(circle at 85% 30%, rgba(34,197,94,.16), transparent 55%),
+        radial-gradient(circle at 55% 110%, rgba(167,139,250,.14), transparent 55%);
+      pointer-events:none;
+    }
+    .heroCard > *{position:relative}
+    .heroPad{padding:22px}
+    .kicker{
+      display:inline-flex;gap:10px;align-items:center;
+      padding:7px 10px;border-radius:999px;
+      background:rgba(255,255,255,.06);
+      border:1px solid var(--line);
+      color:var(--muted);
+      font-weight:1000;
+      font-size:.86rem;
+    }
+    h1{
+      font-family:Manrope;
+      font-size:34px;
+      letter-spacing:-.03em;
+      margin:12px 0 10px;
+      line-height:1.15;
+    }
+    .lead{
+      margin:0;
+      color:#dbeafe;
+      line-height:1.8;
+      font-size:1.02rem;
+      max-width:980px;
+    }
+    .pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .pill{
+      font-size:.82rem;font-weight:1000;
+      padding:7px 10px;border-radius:999px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.05);
+      color:#e2e8f0;
+    }
+    .pill.a{border-color:rgba(56,189,248,.35);background:rgba(56,189,248,.08)}
+    .pill.b{border-color:rgba(34,197,94,.35);background:rgba(34,197,94,.08)}
+    .pill.c{border-color:rgba(167,139,250,.35);background:rgba(167,139,250,.08)}
+    .heroSide{
+      display:grid;gap:12px;
+    }
+    .sideCard{
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      background:rgba(255,255,255,.04);
+      box-shadow:var(--shadow);
+      padding:18px;
+    }
+    .sideCard b{font-family:Manrope}
+    .sideCard p{margin:8px 0 0;color:var(--muted);line-height:1.7}
+
+    /* SEO anchor link style */
+    .seoLink{
+      display:inline-flex;align-items:center;gap:10px;
+      padding:4px 10px;
+      border-radius:999px;
+      font-weight:1000;
+      text-decoration:none;
+      color:#06121f;
+      background:linear-gradient(120deg,var(--accent),#60a5fa);
+      border:1px solid rgba(56,189,248,.35);
+      box-shadow:0 10px 25px rgba(56,189,248,.14);
+      white-space:nowrap;
+      transition:.2s ease;
+    }
+    .seoLink:hover{transform:translateY(-1px);filter:brightness(1.03)}
+    .seoLink:after{content:"↗";font-weight:1000}
+
+    /* Section base */
+    section{padding:34px 0}
+    .center{
+      text-align:center;
+      max-width:980px;
+      margin:0 auto 14px;
+    }
+    .center h2{
+      font-family:Manrope;
+      letter-spacing:-.02em;
+      margin:0 0 10px;
+    }
+    .center p{margin:0;color:var(--muted);line-height:1.85}
+
+    /* Cards grid */
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .card{
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    .pad{padding:18px}
+    .title{
+      font-family:Manrope;
+      margin:0 0 8px;
+      letter-spacing:-.01em;
+    }
+    .text{
+      margin:0;
+      color:var(--muted);
+      line-height:1.75;
+    }
+
+    /* Video */
+    .videoGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+    .vFrame{position:relative;width:100%;aspect-ratio:16/9;background:rgba(255,255,255,.05)}
+    .vFrame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+    /* Article */
+    .article p{margin:0 0 14px;color:var(--muted);line-height:1.9}
+    .article h3{font-family:Manrope;margin:20px 0 10px}
+
+    /* Contact + Map */
+    .grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:14px;align-items:start}
+    .kv{
+      padding:12px;border-radius:16px;border:1px solid var(--line);
+      background:rgba(255,255,255,.04);
+      margin-top:10px;
+    }
+    .kv b{font-family:Manrope}
+    .kv p{margin:6px 0 0;color:var(--muted);line-height:1.7}
+    .kv a{color:#dbeafe;font-weight:1000;text-decoration:none}
+    .kv a:hover{text-decoration:underline}
+    .map iframe{width:100%;border:0;display:block}
+
+    /* Footer */
+    footer{
+      margin-top:22px;
+      border-top:1px solid var(--line);
+      background:rgba(11,18,32,.70);
+      backdrop-filter: blur(12px);
+    }
+    .footerTop{padding:28px 0}
+    .footerGrid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:14px}
+    .footerGrid h5{
+      margin:0 0 10px;
+      font-family:Manrope;
+      letter-spacing:.10em;
+      text-transform:uppercase;
+      font-size:12px;
+      color:#e2e8f0;
+    }
+    .links{display:flex;flex-direction:column;gap:9px}
+    .links a{
+      color:#cbd5e1;
+      text-decoration:none;
+      font-weight:900;
+      opacity:.9;
+    }
+    .links a:hover{opacity:1;text-decoration:underline}
+    .fine{
+      padding:14px 0;
+      border-top:1px solid var(--line);
+      color:#94a3b8;
+      font-size:.9rem;
+      display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    }
+
+    @media(max-width:1020px){
+      .heroGrid,.grid2{grid-template-columns:1fr}
+      .grid3,.videoGrid,.footerGrid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="container">
+      <div class="row">
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <span class="chip">📍 <b>Prescott Valley</b> • 7245 E 2nd St., Suite C • AZ 86314</span>
+          <span class="chip">🕒 Office M–F 8–5 • Showroom 9–4</span>
+        </div>
+        <div class="actions">
+          <!-- Interlinking to your Netlify page -->
+          <a class="btn ghost" href="https://ablereadyllc.netlify.app/" target="_blank" rel="noopener">View Projects</a>
+          <a class="btn primary" href="#contact">Get a Quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <div class="navRow">
+        <div class="brand">
+          <div class="logo">AR</div>
+          <div class="brandText">
+            <b>Able & Ready Construction</b>
+            <span>Prescott Valley • Prescott, AZ</span>
+          </div>
+        </div>
+
+        <nav>
+          <a href="#services">Services</a>
+          <a href="#why">Why Us</a>
+          <a href="#videos">Videos</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="#location">Location</a>
+        </nav>
+
+        <a class="phone" href="tel:+19287756178">📞 (928) 775-6178</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="heroGrid">
+
+        <div class="heroCard">
+          <div class="heroPad">
+            <span class="kicker">Local Remodeling • Prescott AZ</span>
+            <h1>Beautiful Bathrooms Built for Real Life</h1>
+            <p class="lead">
+              From planning to final installation, we deliver durable upgrades with clean finishes and smart layouts.
+              Explore our
+              <a class="seoLink" href="https://ablereadyllc.com/" target="_blank" rel="noopener">bathroom remodels</a>
+              and see how our team improves comfort, usability, and long-term home value.
+            </p>
+
+            <div class="pills">
+              <span class="pill a"><a href="https://ablereadyllc.com/">Bathroom Reconstruction</a></span>
+              <span class="pill b">Bathtub Upgrades</span>
+              <span class="pill c">Tile Showers</span>
+              <span class="pill">Flooring</span>
+              <span class="pill">Kitchen Remodels</span>
+            </div>
+
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+              <a class="btn primary" href="#contact">Request a Quote</a>
+              <a class="btn ghost" href="https://ablereadyllc.netlify.app/" target="_blank" rel="noopener">See More Work</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="heroSide">
+          <div class="sideCard">
+            <b>Fast, Clear Planning</b>
+            <p>We help you pick layout, materials, and finishes upfront—so your project stays organized.</p>
+          </div>
+          <div class="sideCard">
+            <b>Durability First</b>
+            <p>Waterproofing, ventilation, and prep work are built into every bathroom project.</p>
+          </div>
+          <div class="sideCard">
+            <b>Local Service</b>
+            <p>Serving Prescott Valley and Prescott with remodeling you can feel confident about.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="anchor">
+    <div class="container">
+      <div class="center">
+        <h2>Most Popular Services</h2>
+        <p>High-quality remodeling services designed for comfort, durability, and a clean finished look.</p>
+      </div>
+
+      <div class="grid3">
+        <div class="card"><div class="pad">
+          <h3 class="title">Bathroom Reconstruction</h3>
+          <p class="text">Rebuild the space correctly with waterproofing, ventilation upgrades, and durable materials.</p>
+        </div></div>
+
+        <div class="card"><div class="pad">
+          <h3 class="title">Bathroom Remodels</h3>
+          <p class="text">Upgrade layout, tile, fixtures, and finishes to improve comfort and daily usability.</p>
+        </div></div>
+
+        <div class="card"><div class="pad">
+          <h3 class="title">Tile Showers & Bathtubs</h3>
+          <p class="text">Modern shower systems and bathtub upgrades installed with proper prep and clean detail work.</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="videos" class="anchor">
+    <div class="container">
+      <div class="center">
+        <h2>Project Videos</h2>
+        <p>Auto-play, loop, and muted project highlights (no click buttons).</p>
+      </div>
+
+      <div class="videoGrid">
+        <div class="card">
+          <div class="vFrame">
+            <iframe src="https://www.youtube.com/embed/q6G-DMUPS8c?autoplay=1&mute=1&loop=1&playlist=q6G-DMUPS8c&controls=0&rel=0&modestbranding=1&playsinline=1"
+              title="Video 1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="pad">
+            <h3 class="title">Bathroom Finish Details</h3>
+            <p class="text">Clean lines, modern finishes, and durable installation methods.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="vFrame">
+            <iframe src="https://www.youtube.com/embed/T2hDnOLIrR8?autoplay=1&mute=1&loop=1&playlist=T2hDnOLIrR8&controls=0&rel=0&modestbranding=1&playsinline=1"
+              title="Video 2" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="pad">
+            <h3 class="title">Shower & Tile Upgrade</h3>
+            <p class="text">Modern tile work with a polished, easy-to-maintain finish.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="vFrame">
+            <iframe src="https://www.youtube.com/embed/4cW1wNz3SJE?autoplay=1&mute=1&loop=1&playlist=4cW1wNz3SJE&controls=0&rel=0&modestbranding=1&playsinline=1"
+              title="Video 3" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="pad">
+            <h3 class="title">Before & After</h3>
+            <p class="text">See how planning + correct prep improves final results.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="anchor">
+    <div class="container">
+      <div class="center">
+        <h2>About Us</h2>
+        <p>We help Prescott homeowners upgrade comfort and function with a process built on durability.</p>
+      </div>
+
+      <div class="grid2">
+        <div class="card"><div class="pad article">
+          <p>
+            Able & Ready Construction supports homeowners in Prescott Valley and Prescott with bathroom reconstruction,
+            bathtub upgrades, tile showers, flooring, and full remodel planning. We focus on preparation, moisture control,
+            and clean finishing details so your space performs well long-term.
+          </p>
+          <p>
+            For more photos and project examples, you can also visit our project page at
+            <a class="btn ghost" href="https://ablereadyllc.netlify.app/" target="_blank" rel="noopener">ablereadyllc.netlify.app</a>.
+          </p>
+        </div></div>
+
+        <div class="card"><div class="pad">
+          <h3 class="title">Service Areas</h3>
+          <p class="text">Prescott, Prescott Valley, and nearby areas in Northern Arizona.</p>
+
+          <div class="kv">
+            <b>Office Hours</b>
+            <p>Mon–Fri 8am–5pm • Showroom 9am–4pm</p>
+          </div>
+          <div class="kv">
+            <b>Phone</b>
+            <p><a href="tel:+19287756178">(928) 775-6178</a></p>
+          </div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="anchor">
+    <div class="container">
+      <div class="center">
+        <h2>Contact Us</h2>
+        <p><b>Make your dreams a reality.</b> Let’s start the conversation.</p>
+      </div>
+
+      <div class="grid2">
+        <div class="card"><div class="pad">
+          <h3 class="title">Let’s Start the Conversation</h3>
+
+          <div class="kv">
+            <b>Address</b>
+            <p>7245 E 2nd St., Suite C<br>Prescott Valley, AZ 86314</p>
+          </div>
+
+          <div class="kv">
+            <b>Call Us</b>
+            <p><a href="tel:+19287756178">(928) 775-6178</a></p>
+          </div>
+
+          <div class="kv">
+            <b>Hours</b>
+            <p>Office: M–F 8am–5pm<br>Showroom: M–F 9am–4pm<br>Closed on major holidays.</p>
+          </div>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+            <a class="btn primary" href="tel:+19287756178">Call Now</a>
+            <a class="btn ghost" href="https://ablereadyllc.com/" target="_blank" rel="noopener">Official Website</a>
+          </div>
+        </div></div>
+
+        <div class="card map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.864546181257!2d-112.33827559999999!3d34.582293799999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x872d24019f4780e1%3A0xe7781786935a8fec!2sAble%20%26%20Ready%20Construction%2C%20LLC!5e0!3m2!1sen!2s!4v1768377826213!5m2!1sen!2s"
+            height="430"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footerTop">
+      <div class="container">
+        <div class="footerGrid">
+          <div>
+            <h5>About</h5>
+            <div style="font-weight:900;font-family:Manrope;font-size:18px;margin-bottom:10px">Able & Ready Construction</div>
+            <div style="color:var(--muted);line-height:1.8">
+              Serving Prescott Valley and Prescott with bathroom reconstruction, bathtub upgrades, tile showers, flooring, and remodeling.
+              Explore more work on <a href="https://ablereadyllc.netlify.app/" target="_blank" rel="noopener" style="font-weight:1000">our project page</a>.
+            </div>
+          </div>
+
+          <div>
+            <h5>Quick Links</h5>
+            <div class="links">
+              <a href="#services">Services</a>
+              <a href="#why">Why Choose Us</a>
+              <a href="#videos">Videos</a>
+              <a href="#about">About Us</a>
+              <a href="#contact">Contact</a>
+            </div>
+          </div>
+
+          <div>
+            <h5>Get in Touch</h5>
+            <div class="links">
+              <a href="tel:+19287756178">(928) 775-6178</a>
+              <a href="https://ablereadyllc.com/" target="_blank" rel="noopener">Official Website</a>
+              <a href="https://ablereadyllc.netlify.app/" target="_blank" rel="noopener">Project Examples</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="fine">
+          <div>© 2026 Able & Ready Construction • Prescott AZ</div>
+          <div>Quick links jump to sections on this page.</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LocalBusiness Schema -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"Able And Ready Construction",
+    "url":"https://ablereadyllc.com/",
+    "telephone":"+1-928-775-6178",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"7245 E 2nd St., Suite C",
+      "addressLocality":"Prescott Valley",
+      "addressRegion":"AZ",
+      "postalCode":"86314",
+      "addressCountry":"US"
+    },
+    "areaServed":["Prescott, AZ","Prescott Valley, AZ"],
+    "description":"Able And Ready Construction provides bathroom reconstruction, bathroom remodels, and bathtub upgrades in Prescott, AZ."
+  }
+  </script>
+
+</body>
+</html>
